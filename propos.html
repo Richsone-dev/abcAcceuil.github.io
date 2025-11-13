@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+  <h1 id="titre">Bonjour !</h1>
+  <input type="text" id="champTexte" placeholder="Écris quelque chose..." />
+  <button id="bouton">Changer le titre</button>
+
+
+    <script>
+        let titre = document.getElementById("titre");
+let champTexte = document.getElementById("champTexte");
+let bouton = document.getElementById("bouton");
+
+// Événement : au clic sur le bouton, changer le contenu du titre
+bouton.addEventListener("click", function () {
+  let nouveauTexte = champTexte.value;
+  if (nouveauTexte.trim() !== "") {
+    titre.textContent = nouveauTexte;
+  } else {
+    titre.textContent = "Bonjour !";
+  }
+});
+    </script>
+</body>
+</html>
